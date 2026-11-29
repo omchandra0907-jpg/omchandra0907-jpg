@@ -65,6 +65,190 @@
       </div>
     </section>
 
+    <section id="systems" class="section" aria-labelledby="systems-heading">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="systems-heading" class="section-title">Selected Systems &amp; Research</h2>
+          <p class="section-note">8 projects &middot; live web labs linked</p>
+        </div>
+
+        <p class="subsection-label">Flagship Systems</p>
+        <div class="project-list">
+
+          <article class="project-row">
+            <div class="project-top">
+              <div class="project-id">
+                <h3 class="project-name">mirage-pot</h3>
+                <span class="project-kind">Deception Platform</span>
+              </div>
+              <div class="project-actions">
+                <a class="action-live" href="https://omchandra0907-jpg.github.io/mirage-pot/" target="_blank" rel="noopener noreferrer">Live Attack HUD &#8599;</a>
+                <a class="action-src" href="https://github.com/omchandra0907-jpg/mirage-pot" target="_blank" rel="noopener noreferrer">Source &#8599;</a>
+              </div>
+            </div>
+            <p class="project-desc">
+              Adaptive deception SSH honeypot powered by a non-blocking <code>asyncssh</code> server and an isolated copy-on-write in-memory POSIX VFS per attacker session. Injects session-unique canary credentials when <code>.env</code> or <code>id_rsa</code> are probed and maps commands to MITRE ATT&amp;CK techniques.
+            </p>
+            <div class="project-meta">
+              <ul class="tag-row">
+                <li class="tag">Python 3.10+</li>
+                <li class="tag">AsyncIO</li>
+                <li class="tag">asyncssh</li>
+                <li class="tag">MITRE ATT&amp;CK</li>
+              </ul>
+              <span class="metric">10/10 pytest &middot; 0 host disk writes</span>
+            </div>
+            <details class="arch-details">
+              <summary>Architecture notes</summary>
+              <div class="arch-notes">
+                <ul>
+                  <li>Per-connection in-memory POSIX filesystem prevents lateral persistence or host escape.</li>
+                  <li>Maps live shell activity to ATT&amp;CK IDs (<code>T1082</code>, <code>T1003</code>, <code>T1105</code>, <code>T1070</code>).</li>
+                  <li>Records inter-keystroke deltas for deterministic 1x/4x session replay in the telemetry HUD.</li>
+                </ul>
+              </div>
+            </details>
+          </article>
+
+          <article class="project-row">
+            <div class="project-top">
+              <div class="project-id">
+                <h3 class="project-name">ghost-drop</h3>
+                <span class="project-kind">Applied Cryptography</span>
+              </div>
+              <div class="project-actions">
+                <a class="action-live" href="https://omchandra0907-jpg.github.io/ghost-drop/" target="_blank" rel="noopener noreferrer">Web Crypto Lab &#8599;</a>
+                <a class="action-src" href="https://github.com/omchandra0907-jpg/ghost-drop" target="_blank" rel="noopener noreferrer">Source &#8599;</a>
+              </div>
+            </div>
+            <p class="project-desc">
+              Coercion-resistant steganographic dead-drop CLI with plausible deniability via collision-free dual payload embedding (decoy + secret) across partitioned channel domains. Derives AES-256-GCM keys and 64-bit PRNG permutation seeds using Argon2id.
+            </p>
+            <div class="project-meta">
+              <ul class="tag-row">
+                <li class="tag">Python 3.10+</li>
+                <li class="tag">Argon2id</li>
+                <li class="tag">AES-256-GCM</li>
+                <li class="tag">NumPy</li>
+              </ul>
+              <span class="metric">Pixel drift &le; 1 &middot; PSNR &gt; 51.0 dB</span>
+            </div>
+            <details class="arch-details">
+              <summary>Architecture notes</summary>
+              <div class="arch-notes">
+                <ul>
+                  <li>Overwrites untouched LSB capacity with uniform <code>os.urandom</code> noise to equalize statistical entropy across the cover image.</li>
+                  <li>Partitioned PRNG scatter paths ensure decoy and hidden payloads never collide in pixel space.</li>
+                </ul>
+              </div>
+            </details>
+          </article>
+
+          <article class="project-row">
+            <div class="project-top">
+              <div class="project-id">
+                <h3 class="project-name">alchem-c</h3>
+                <span class="project-kind">C99 Cellular Engine</span>
+              </div>
+              <div class="project-actions">
+                <a class="action-live" href="https://omchandra0907-jpg.github.io/alchem-c/" target="_blank" rel="noopener noreferrer">Falling-Sand Lab &#8599;</a>
+                <a class="action-src" href="https://github.com/omchandra0907-jpg/alchem-c" target="_blank" rel="noopener noreferrer">Source &#8599;</a>
+              </div>
+            </div>
+            <p class="project-desc">
+              Terminal falling-sand and chemical reaction simulation backed by a cache-aligned 1D linear grid (<code>cell_t *grid</code>) of 4-byte bit-packed cells. Composites ANSI 24-bit TrueColor half-blocks (<code>&#9600;</code>) in a single POSIX <code>write()</code> syscall with SGR 1006 mouse input.
+            </p>
+            <div class="project-meta">
+              <ul class="tag-row">
+                <li class="tag">C99</li>
+                <li class="tag">POSIX / termios</li>
+                <li class="tag">ASan / UBSan</li>
+                <li class="tag">GNU Make</li>
+              </ul>
+              <span class="metric">60 FPS &middot; 0 tick heap allocations</span>
+            </div>
+            <details class="arch-details">
+              <summary>Architecture notes</summary>
+              <div class="arch-notes">
+                <ul>
+                  <li>4-byte packed cell layout (<code>type</code>, <code>clock</code>, <code>life</code>, <code>tint</code>) maximizes L1/L2 spatial cache locality.</li>
+                  <li>Alternating horizontal sweep direction per tick prevents directional bias in granular and fluid dispersion.</li>
+                </ul>
+              </div>
+            </details>
+          </article>
+
+          <article class="project-row">
+            <div class="project-top">
+              <div class="project-id">
+                <h3 class="project-name">chrono-git</h3>
+                <span class="project-kind">WebGL Cartography</span>
+              </div>
+              <div class="project-actions">
+                <a class="action-live" href="https://omchandra0907-jpg.github.io/chrono-git/" target="_blank" rel="noopener noreferrer">3D City Visualizer &#8599;</a>
+                <a class="action-src" href="https://github.com/omchandra0907-jpg/chrono-git" target="_blank" rel="noopener noreferrer">Source &#8599;</a>
+              </div>
+            </div>
+            <p class="project-desc">
+              3D git repository time-machine converting hierarchical directory trees into area-conserving 2D ground coordinates via a pure TypeScript squarified treemap engine (Bruls et al.), rendered in a single <code>THREE.InstancedMesh</code> draw call.
+            </p>
+            <div class="project-meta">
+              <ul class="tag-row">
+                <li class="tag">TypeScript 5.3</li>
+                <li class="tag">Three.js</li>
+                <li class="tag">WebGL</li>
+                <li class="tag">Vitest</li>
+              </ul>
+              <span class="metric">Single draw call &middot; 60 FPS WebGL</span>
+            </div>
+            <details class="arch-details">
+              <summary>Architecture notes</summary>
+              <div class="arch-notes">
+                <ul>
+                  <li>Maps lines of code to extruded building height, syntax categories to palette channels, and recency to emissive decay.</li>
+                  <li>Supports timeline scrubbing across repository commit history without rebuilding scene geometry buffers.</li>
+                </ul>
+              </div>
+            </details>
+          </article>
+
+          <article class="project-row">
+            <div class="project-top">
+              <div class="project-id">
+                <h3 class="project-name">beat-lens</h3>
+                <span class="project-kind">Real-Time DSP</span>
+              </div>
+              <div class="project-actions">
+                <a class="action-live" href="https://omchandra0907-jpg.github.io/beat-lens/" target="_blank" rel="noopener noreferrer">Web Audio Visualizer &#8599;</a>
+                <a class="action-src" href="https://github.com/omchandra0907-jpg/beat-lens" target="_blank" rel="noopener noreferrer">Source &#8599;</a>
+              </div>
+            </div>
+            <p class="project-desc">
+              Lock-free circular audio ring buffer computing 2048-point Hann-windowed real FFT magnitudes mapped across 48 logarithmic cochlear bands (20 Hz &ndash; 16 kHz) with gravity-decay peak holds and background acoustic feature extraction.
+            </p>
+            <div class="project-meta">
+              <ul class="tag-row">
+                <li class="tag">Python 3.10+</li>
+                <li class="tag">NumPy / SciPy</li>
+                <li class="tag">sounddevice</li>
+                <li class="tag">Web Audio API</li>
+              </ul>
+              <span class="metric">Sub-ms rFFT &middot; 60 Hz UI / 2 Hz MFCC</span>
+            </div>
+            <details class="arch-details">
+              <summary>Architecture notes</summary>
+              <div class="arch-notes">
+                <ul>
+                  <li>Decoupled two-speed pipeline: 60 Hz ANSI TrueColor bar rendering plus a 2 Hz worker computing 13 MFCCs, spectral centroid, and spectral flux.</li>
+                </ul>
+              </div>
+            </details>
+          </article>
+
+        </div>
+
+      </div>
+    </section>
   </main>
 
   <footer class="site-footer">
