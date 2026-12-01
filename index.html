@@ -324,6 +324,55 @@
       </div>
     </section>
 
+    <section id="benchmarks" class="section" aria-labelledby="benchmarks-heading">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="benchmarks-heading" class="section-title">Verification &amp; Benchmarks</h2>
+          <p class="section-note">Measured invariants</p>
+        </div>
+
+        <div tabindex="0" role="region" aria-labelledby="benchmarks-heading" class="table-wrapper">
+          <table class="bench-table">
+            <caption class="sr-only">Verified architectural milestones and test invariants</caption>
+            <thead>
+              <tr>
+                <th scope="col">System</th>
+                <th scope="col">Architectural Mechanism</th>
+                <th scope="col">Verification</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">alchem-c</th>
+                <td>4-byte bit-packed cells in a flat 1D buffer with single-syscall ANSI TrueColor compositor</td>
+                <td>ASan &amp; UBSan clean &middot; 0 tick allocs &middot; 60 FPS</td>
+              </tr>
+              <tr>
+                <th scope="row">mirage-pot</th>
+                <td>Copy-on-write in-memory POSIX VFS per SSH session with dynamic canary credential baiting</td>
+                <td>10/10 pytest suite &middot; 0 host disk touches</td>
+              </tr>
+              <tr>
+                <th scope="row">ghost-drop</th>
+                <td>Dual-payload Argon2id + AES-256-GCM embedding with uniform entropy equalization</td>
+                <td>Pixel drift &le; 1 &middot; PSNR &gt; 51.0 dB</td>
+              </tr>
+              <tr>
+                <th scope="row">chrono-git</th>
+                <td>Pure TypeScript squarified treemap layout rendered in one GPU InstancedMesh</td>
+                <td>60 FPS WebGL &middot; 1 draw call</td>
+              </tr>
+              <tr>
+                <th scope="row">beat-lens</th>
+                <td>Lock-free circular ring buffer with 48-band logarithmic Hann rFFT &amp; MFCC worker</td>
+                <td>Sub-ms FFT latency &middot; 60 Hz / 2 Hz split</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
   </main>
 
   <footer class="site-footer">
