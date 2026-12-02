@@ -7,15 +7,15 @@
   <meta http-equiv="Content-Security-Policy"
         content="default-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; script-src 'none'; img-src 'self' data:; connect-src 'none'; base-uri 'none'; form-action 'none';" />
 
-  <title>Om Chandra — Systems &amp; Security Engineering</title>
-  <meta name="description" content="Om Chandra — B.Cyber undergraduate at IIT Madras. Building low-level C99 engines, adaptive deception platforms, applied cryptography, and real-time DSP systems." />
+  <title>Om Chandra — Systems, Security &amp; DSP</title>
+  <meta name="description" content="Om Chandra — B.Cyber undergraduate at IIT Madras. Building low-level C99 engines, SSH deception honeypots, applied cryptography, and real-time WebGL/DSP tools." />
   <meta name="author" content="Om Chandra" />
   <meta name="theme-color" content="#09090b" />
 
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://omchandra.me/" />
-  <meta property="og:title" content="Om Chandra — Systems &amp; Security Engineering" />
-  <meta property="og:description" content="B.Cyber @ IIT Madras. Low-level systems, deception platforms, applied cryptography, and computational graphics." />
+  <meta property="og:title" content="Om Chandra — Systems, Security &amp; DSP" />
+  <meta property="og:description" content="B.Cyber @ IIT Madras. C99 engines, deception platforms, applied cryptography, and interactive browser labs." />
 
   <link rel="icon" href="favicon.svg" type="image/svg+xml" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -26,17 +26,19 @@
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
 
+  <div class="ambient-grid" aria-hidden="true"></div>
+
   <header class="site-header">
     <div class="container header-inner">
       <a class="wordmark" href="#top">
-        <span class="wordmark-dot" aria-hidden="true"></span>
+        <span class="wordmark-mark" aria-hidden="true">OC</span>
         <span>omchandra.me</span>
       </a>
       <nav aria-label="Primary navigation">
         <ul class="nav-links">
-          <li><a href="#systems">Systems</a></li>
+          <li><a href="#systems">Projects</a></li>
           <li><a href="#benchmarks">Benchmarks</a></li>
-          <li><a href="#logs">Logs</a></li>
+          <li><a href="#logs">Timeline</a></li>
           <li><a href="#stack">Stack</a></li>
         </ul>
       </nav>
@@ -45,278 +47,410 @@
 
   <main id="main">
     <section id="top" class="hero">
-      <div class="container">
-        <p class="hero-kicker">B.CYBER UNDERGRADUATE &middot; IIT MADRAS (2026&ndash;2030)</p>
-        <h1>Om Chandra</h1>
-        <p class="hero-lead">
-          I build <strong>low-level systems</strong>, <strong>adaptive deception honeypots</strong>,
-          <strong>applied cryptographic dead-drops</strong>, and <strong>real-time DSP &amp; WebGL tools</strong>.
-          My engineering focuses on cache locality, in-memory POSIX sandboxing, deterministic memory safety, and zero-bloat execution.
-        </p>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="hero-kicker">IIT MADRAS &middot; B.CYBER (2026&ndash;2030) &middot; CHENNAI / MUNGER</p>
+          <h1>Om Chandra</h1>
+          <p class="hero-lead">
+            I build software close to the metal&mdash;<strong>C99 simulations</strong>, <strong>in-memory SSH honeypots</strong>,
+            <strong>steganographic tools</strong>, and <strong>real-time audio &amp; WebGL visualizers</strong>.
+            Most days I'm writing C, Python, or TypeScript inside Neovim on Arch Linux.
+          </p>
 
-        <div class="hero-meta">
-          <div class="meta-links">
-            <a class="link-subtle" href="https://github.com/omchandra0907-jpg" target="_blank" rel="noopener noreferrer">GitHub</a>
-            <a class="link-subtle" href="https://www.linkedin.com/in/om-chandra-198812425/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-            <a class="link-subtle" href="mailto:omchandra0907@gmail.com">omchandra0907@gmail.com</a>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#systems">View Projects</a>
+            <a class="btn btn-secondary" href="https://github.com/omchandra0907-jpg" target="_blank" rel="noopener noreferrer">GitHub &#8599;</a>
+            <a class="btn btn-secondary" href="https://www.linkedin.com/in/om-chandra-198812425/" target="_blank" rel="noopener noreferrer">LinkedIn &#8599;</a>
+            <a class="btn btn-ghost" href="mailto:omchandra0907@gmail.com">omchandra0907@gmail.com</a>
           </div>
-          <span class="meta-location">Chennai / Munger, India &middot; Arch Linux</span>
         </div>
+
+        <aside class="labs-panel" aria-label="Live interactive web labs">
+          <div class="labs-panel-head">
+            <span class="labs-title">Live Web Labs</span>
+            <span class="labs-sub">Interactive browser builds</span>
+          </div>
+          <ul class="labs-list">
+            <li>
+              <a class="lab-link" href="https://omchandra0907-jpg.github.io/mirage-pot/" target="_blank" rel="noopener noreferrer">
+                <span class="lab-dot dot-sky" aria-hidden="true"></span>
+                <span class="lab-name">mirage-pot</span>
+                <span class="lab-role">SSH Attack HUD</span>
+                <span class="lab-arrow" aria-hidden="true">&#8599;</span>
+              </a>
+            </li>
+            <li>
+              <a class="lab-link" href="https://omchandra0907-jpg.github.io/ghost-drop/" target="_blank" rel="noopener noreferrer">
+                <span class="lab-dot dot-emerald" aria-hidden="true"></span>
+                <span class="lab-name">ghost-drop</span>
+                <span class="lab-role">Stego Crypto Lab</span>
+                <span class="lab-arrow" aria-hidden="true">&#8599;</span>
+              </a>
+            </li>
+            <li>
+              <a class="lab-link" href="https://omchandra0907-jpg.github.io/alchem-c/" target="_blank" rel="noopener noreferrer">
+                <span class="lab-dot dot-amber" aria-hidden="true"></span>
+                <span class="lab-name">alchem-c</span>
+                <span class="lab-role">Falling-Sand Lab</span>
+                <span class="lab-arrow" aria-hidden="true">&#8599;</span>
+              </a>
+            </li>
+            <li>
+              <a class="lab-link" href="https://omchandra0907-jpg.github.io/chrono-git/" target="_blank" rel="noopener noreferrer">
+                <span class="lab-dot dot-violet" aria-hidden="true"></span>
+                <span class="lab-name">chrono-git</span>
+                <span class="lab-role">3D Git Metropolis</span>
+                <span class="lab-arrow" aria-hidden="true">&#8599;</span>
+              </a>
+            </li>
+            <li>
+              <a class="lab-link" href="https://omchandra0907-jpg.github.io/beat-lens/" target="_blank" rel="noopener noreferrer">
+                <span class="lab-dot dot-rose" aria-hidden="true"></span>
+                <span class="lab-name">beat-lens</span>
+                <span class="lab-role">48-Band rFFT Audio</span>
+                <span class="lab-arrow" aria-hidden="true">&#8599;</span>
+              </a>
+            </li>
+            <li>
+              <a class="lab-link" href="https://omchandra0907-jpg.github.io/Analyzer-VCD-/" target="_blank" rel="noopener noreferrer">
+                <span class="lab-dot dot-zinc" aria-hidden="true"></span>
+                <span class="lab-name">Analyzer(VCD)</span>
+                <span class="lab-role">Digital Waveforms</span>
+                <span class="lab-arrow" aria-hidden="true">&#8599;</span>
+              </a>
+            </li>
+          </ul>
+        </aside>
       </div>
     </section>
 
     <section id="systems" class="section" aria-labelledby="systems-heading">
       <div class="container">
         <div class="section-header">
-          <h2 id="systems-heading" class="section-title">Selected Systems &amp; Research</h2>
-          <p class="section-note">8 projects &middot; live web labs linked</p>
+          <div>
+            <h2 id="systems-heading" class="section-title">Selected Engineering</h2>
+            <p class="section-sub">Systems, security tools, graphics, and hardware builds.</p>
+          </div>
+          <fieldset class="filter-bar">
+            <legend class="sr-only">Filter projects by category</legend>
+            <label class="filter-pill">
+              <input type="radio" name="proj-cat" value="all" checked />
+              <span>All</span>
+            </label>
+            <label class="filter-pill">
+              <input type="radio" name="proj-cat" value="systems" />
+              <span>Systems</span>
+            </label>
+            <label class="filter-pill">
+              <input type="radio" name="proj-cat" value="security" />
+              <span>Security</span>
+            </label>
+            <label class="filter-pill">
+              <input type="radio" name="proj-cat" value="graphics" />
+              <span>Graphics &amp; DSP</span>
+            </label>
+            <label class="filter-pill">
+              <input type="radio" name="proj-cat" value="hardware" />
+              <span>Hardware</span>
+            </label>
+          </fieldset>
         </div>
 
-        <p class="subsection-label">Flagship Systems</p>
-        <div class="project-list">
+        <div class="bento-grid">
 
-          <article class="project-row">
-            <div class="project-top">
-              <div class="project-id">
-                <h3 class="project-name">mirage-pot</h3>
-                <span class="project-kind">Deception Platform</span>
+          <!-- 1. mirage-pot (span-2 featured) -->
+          <article class="bento-card span-2" data-cat="security">
+            <div class="card-split">
+              <div class="card-body">
+                <div class="card-top">
+                  <div class="card-titles">
+                    <span class="card-kicker">Deception &amp; Telemetry</span>
+                    <h3>mirage-pot</h3>
+                  </div>
+                  <div class="card-links">
+                    <a class="action-live" href="https://omchandra0907-jpg.github.io/mirage-pot/" target="_blank" rel="noopener noreferrer">Live Attack HUD &#8599;</a>
+                    <a class="action-src" href="https://github.com/omchandra0907-jpg/mirage-pot" target="_blank" rel="noopener noreferrer">Source &#8599;</a>
+                  </div>
+                </div>
+                <p class="card-desc">
+                  Non-blocking <code>asyncssh</code> honeypot that spins up an isolated copy-on-write POSIX filesystem in RAM for every attacker session. When bots probe <code>.env</code> or <code>id_rsa</code>, it generates unique canary credentials on the fly, tags commands with MITRE ATT&amp;CK IDs, and logs keystroke timing for 1x/4x replay.
+                </p>
+                <div class="card-foot">
+                  <ul class="tag-row">
+                    <li class="tag">Python 3.10+</li>
+                    <li class="tag">AsyncIO</li>
+                    <li class="tag">asyncssh</li>
+                    <li class="tag">MITRE ATT&amp;CK</li>
+                  </ul>
+                  <span class="metric">10/10 pytest &middot; 0 disk writes</span>
+                </div>
+                <details class="arch-details">
+                  <summary>Architecture notes</summary>
+                  <div class="arch-notes">
+                    <ul>
+                      <li>Per-session in-memory POSIX VFS prevents host filesystem touches or cross-session leaks.</li>
+                      <li>Maps shell actions to ATT&amp;CK techniques (<code>T1082</code>, <code>T1003</code>, <code>T1105</code>, <code>T1070</code>).</li>
+                    </ul>
+                  </div>
+                </details>
               </div>
-              <div class="project-actions">
-                <a class="action-live" href="https://omchandra0907-jpg.github.io/mirage-pot/" target="_blank" rel="noopener noreferrer">Live Attack HUD &#8599;</a>
-                <a class="action-src" href="https://github.com/omchandra0907-jpg/mirage-pot" target="_blank" rel="noopener noreferrer">Source &#8599;</a>
+              <div class="card-visual" aria-hidden="true">
+                <svg viewBox="0 0 260 150" class="schematic">
+                  <rect x="12" y="18" width="66" height="32" rx="5" class="sch-box" />
+                  <text x="45" y="38" text-anchor="middle" class="sch-txt">SSH :2222</text>
+                  <path d="M78 34h28" class="sch-line-accent" />
+                  <rect x="106" y="14" width="76" height="40" rx="5" class="sch-box-accent" />
+                  <text x="144" y="32" text-anchor="middle" class="sch-txt-bright">CoW VFS</text>
+                  <text x="144" y="45" text-anchor="middle" class="sch-sub">in-memory</text>
+                  <path d="M144 54v24" class="sch-line" />
+                  <rect x="92" y="78" width="104" height="30" rx="5" class="sch-box" />
+                  <text x="144" y="97" text-anchor="middle" class="sch-txt">Canary (.env)</text>
+                  <path d="M182 34h20v59h12" class="sch-line" />
+                  <rect x="200" y="78" width="48" height="30" rx="5" class="sch-box" />
+                  <text x="224" y="97" text-anchor="middle" class="sch-txt">HUD</text>
+                  <text x="14" y="134" class="sch-sub">T1082 &middot; T1003 &middot; T1105 &middot; 1x/4x replay</text>
+                </svg>
               </div>
             </div>
-            <p class="project-desc">
-              Adaptive deception SSH honeypot powered by a non-blocking <code>asyncssh</code> server and an isolated copy-on-write in-memory POSIX VFS per attacker session. Injects session-unique canary credentials when <code>.env</code> or <code>id_rsa</code> are probed and maps commands to MITRE ATT&amp;CK techniques.
-            </p>
-            <div class="project-meta">
-              <ul class="tag-row">
-                <li class="tag">Python 3.10+</li>
-                <li class="tag">AsyncIO</li>
-                <li class="tag">asyncssh</li>
-                <li class="tag">MITRE ATT&amp;CK</li>
-              </ul>
-              <span class="metric">10/10 pytest &middot; 0 host disk writes</span>
-            </div>
-            <details class="arch-details">
-              <summary>Architecture notes</summary>
-              <div class="arch-notes">
-                <ul>
-                  <li>Per-connection in-memory POSIX filesystem prevents lateral persistence or host escape.</li>
-                  <li>Maps live shell activity to ATT&amp;CK IDs (<code>T1082</code>, <code>T1003</code>, <code>T1105</code>, <code>T1070</code>).</li>
-                  <li>Records inter-keystroke deltas for deterministic 1x/4x session replay in the telemetry HUD.</li>
-                </ul>
-              </div>
-            </details>
           </article>
 
-          <article class="project-row">
-            <div class="project-top">
-              <div class="project-id">
-                <h3 class="project-name">ghost-drop</h3>
-                <span class="project-kind">Applied Cryptography</span>
+          <!-- 2. ghost-drop -->
+          <article class="bento-card" data-cat="security">
+            <div class="card-visual-top" aria-hidden="true">
+              <svg viewBox="0 0 320 84" class="schematic">
+                <rect x="10" y="14" width="68" height="24" rx="4" class="sch-box" />
+                <text x="44" y="30" text-anchor="middle" class="sch-txt">Argon2id</text>
+                <rect x="10" y="46" width="68" height="24" rx="4" class="sch-box" />
+                <text x="44" y="62" text-anchor="middle" class="sch-txt">AES-GCM</text>
+                <path d="M78 26h28M78 58h28" class="sch-line-accent" />
+                <rect x="106" y="14" width="94" height="56" rx="4" class="sch-box-accent" />
+                <text x="153" y="37" text-anchor="middle" class="sch-txt-bright">Dual PRNG</text>
+                <text x="153" y="52" text-anchor="middle" class="sch-sub">decoy + secret</text>
+                <path d="M200 42h24" class="sch-line" />
+                <rect x="224" y="14" width="86" height="56" rx="4" class="sch-box" />
+                <text x="267" y="37" text-anchor="middle" class="sch-txt">PSNR &gt; 51dB</text>
+                <text x="267" y="52" text-anchor="middle" class="sch-sub">drift &le; 1 px</text>
+              </svg>
+            </div>
+            <div class="card-top">
+              <div class="card-titles">
+                <span class="card-kicker">Applied Cryptography</span>
+                <h3>ghost-drop</h3>
               </div>
-              <div class="project-actions">
-                <a class="action-live" href="https://omchandra0907-jpg.github.io/ghost-drop/" target="_blank" rel="noopener noreferrer">Web Crypto Lab &#8599;</a>
+              <div class="card-links">
+                <a class="action-live" href="https://omchandra0907-jpg.github.io/ghost-drop/" target="_blank" rel="noopener noreferrer">Crypto Lab &#8599;</a>
                 <a class="action-src" href="https://github.com/omchandra0907-jpg/ghost-drop" target="_blank" rel="noopener noreferrer">Source &#8599;</a>
               </div>
             </div>
-            <p class="project-desc">
-              Coercion-resistant steganographic dead-drop CLI with plausible deniability via collision-free dual payload embedding (decoy + secret) across partitioned channel domains. Derives AES-256-GCM keys and 64-bit PRNG permutation seeds using Argon2id.
+            <p class="card-desc">
+              Deniable steganographic dead-drop CLI embedding both a decoy and hidden payload into partitioned channels. Keys and 64-bit permutation seeds come from Argon2id + AES-256-GCM, with untouched bits equalized using <code>os.urandom</code>.
             </p>
-            <div class="project-meta">
+            <div class="card-foot">
               <ul class="tag-row">
-                <li class="tag">Python 3.10+</li>
                 <li class="tag">Argon2id</li>
                 <li class="tag">AES-256-GCM</li>
                 <li class="tag">NumPy</li>
               </ul>
-              <span class="metric">Pixel drift &le; 1 &middot; PSNR &gt; 51.0 dB</span>
+              <span class="metric">PSNR &gt; 51 dB</span>
             </div>
-            <details class="arch-details">
-              <summary>Architecture notes</summary>
-              <div class="arch-notes">
-                <ul>
-                  <li>Overwrites untouched LSB capacity with uniform <code>os.urandom</code> noise to equalize statistical entropy across the cover image.</li>
-                  <li>Partitioned PRNG scatter paths ensure decoy and hidden payloads never collide in pixel space.</li>
-                </ul>
-              </div>
-            </details>
           </article>
 
-          <article class="project-row">
-            <div class="project-top">
-              <div class="project-id">
-                <h3 class="project-name">alchem-c</h3>
-                <span class="project-kind">C99 Cellular Engine</span>
+          <!-- 3. alchem-c -->
+          <article class="bento-card" data-cat="systems">
+            <div class="card-visual-top" aria-hidden="true">
+              <svg viewBox="0 0 320 84" class="schematic">
+                <g transform="translate(12,12)">
+                  <rect x="0" y="48" width="12" height="12" rx="1" fill="#27272a"/>
+                  <rect x="14" y="48" width="12" height="12" rx="1" fill="#27272a"/>
+                  <rect x="28" y="48" width="12" height="12" rx="1" fill="#f59e0b" opacity="0.85"/>
+                  <rect x="42" y="48" width="12" height="12" rx="1" fill="#f59e0b" opacity="0.65"/>
+                  <rect x="56" y="48" width="12" height="12" rx="1" fill="#38bdf8" opacity="0.75"/>
+                  <rect x="70" y="48" width="12" height="12" rx="1" fill="#38bdf8" opacity="0.55"/>
+                  <rect x="28" y="34" width="12" height="12" rx="1" fill="#f59e0b" opacity="0.55"/>
+                  <rect x="42" y="34" width="12" height="12" rx="1" fill="#fb7185" opacity="0.8"/>
+                  <rect x="56" y="34" width="12" height="12" rx="1" fill="#38bdf8" opacity="0.45"/>
+                  <rect x="42" y="20" width="12" height="12" rx="1" fill="#fbbf24" opacity="0.7"/>
+                  <rect x="42" y="6" width="12" height="12" rx="1" fill="#fbbf24" opacity="0.35"/>
+                </g>
+                <rect x="116" y="14" width="192" height="56" rx="4" class="sch-box" />
+                <text x="130" y="35" class="sch-txt">struct cell_t { 4 bytes }</text>
+                <text x="130" y="53" class="sch-sub">1D grid &middot; single write() &middot; 60 FPS</text>
+              </svg>
+            </div>
+            <div class="card-top">
+              <div class="card-titles">
+                <span class="card-kicker">C99 / POSIX Engine</span>
+                <h3>alchem-c</h3>
               </div>
-              <div class="project-actions">
-                <a class="action-live" href="https://omchandra0907-jpg.github.io/alchem-c/" target="_blank" rel="noopener noreferrer">Falling-Sand Lab &#8599;</a>
+              <div class="card-links">
+                <a class="action-live" href="https://omchandra0907-jpg.github.io/alchem-c/" target="_blank" rel="noopener noreferrer">Sand Lab &#8599;</a>
                 <a class="action-src" href="https://github.com/omchandra0907-jpg/alchem-c" target="_blank" rel="noopener noreferrer">Source &#8599;</a>
               </div>
             </div>
-            <p class="project-desc">
-              Terminal falling-sand and chemical reaction simulation backed by a cache-aligned 1D linear grid (<code>cell_t *grid</code>) of 4-byte bit-packed cells. Composites ANSI 24-bit TrueColor half-blocks (<code>&#9600;</code>) in a single POSIX <code>write()</code> syscall with SGR 1006 mouse input.
+            <p class="card-desc">
+              Terminal falling-sand and chemical reaction simulation backed by a flat 1D array of 4-byte bit-packed cells. Renders Unicode half-blocks (<code>&#9600;</code>) in 24-bit TrueColor in one <code>write()</code> syscall with SGR 1006 mouse painting.
             </p>
-            <div class="project-meta">
+            <div class="card-foot">
               <ul class="tag-row">
                 <li class="tag">C99</li>
-                <li class="tag">POSIX / termios</li>
+                <li class="tag">termios</li>
                 <li class="tag">ASan / UBSan</li>
-                <li class="tag">GNU Make</li>
               </ul>
-              <span class="metric">60 FPS &middot; 0 tick heap allocations</span>
+              <span class="metric">0 tick allocs</span>
             </div>
-            <details class="arch-details">
-              <summary>Architecture notes</summary>
-              <div class="arch-notes">
-                <ul>
-                  <li>4-byte packed cell layout (<code>type</code>, <code>clock</code>, <code>life</code>, <code>tint</code>) maximizes L1/L2 spatial cache locality.</li>
-                  <li>Alternating horizontal sweep direction per tick prevents directional bias in granular and fluid dispersion.</li>
-                </ul>
-              </div>
-            </details>
           </article>
 
-          <article class="project-row">
-            <div class="project-top">
-              <div class="project-id">
-                <h3 class="project-name">chrono-git</h3>
-                <span class="project-kind">WebGL Cartography</span>
+          <!-- 4. chrono-git -->
+          <article class="bento-card" data-cat="graphics">
+            <div class="card-visual-top" aria-hidden="true">
+              <svg viewBox="0 0 320 84" class="schematic">
+                <rect x="14" y="18" width="26" height="52" rx="2" class="sch-box-accent" />
+                <rect x="46" y="32" width="36" height="38" rx="2" class="sch-box" />
+                <rect x="88" y="12" width="22" height="58" rx="2" class="sch-box-accent" />
+                <rect x="116" y="40" width="44" height="30" rx="2" class="sch-box" />
+                <rect x="166" y="24" width="28" height="46" rx="2" class="sch-box" />
+                <text x="210" y="36" class="sch-txt">InstancedMesh</text>
+                <text x="210" y="53" class="sch-sub">squarified treemap</text>
+              </svg>
+            </div>
+            <div class="card-top">
+              <div class="card-titles">
+                <span class="card-kicker">WebGL Cartography</span>
+                <h3>chrono-git</h3>
               </div>
-              <div class="project-actions">
-                <a class="action-live" href="https://omchandra0907-jpg.github.io/chrono-git/" target="_blank" rel="noopener noreferrer">3D City Visualizer &#8599;</a>
+              <div class="card-links">
+                <a class="action-live" href="https://omchandra0907-jpg.github.io/chrono-git/" target="_blank" rel="noopener noreferrer">3D City &#8599;</a>
                 <a class="action-src" href="https://github.com/omchandra0907-jpg/chrono-git" target="_blank" rel="noopener noreferrer">Source &#8599;</a>
               </div>
             </div>
-            <p class="project-desc">
-              3D git repository time-machine converting hierarchical directory trees into area-conserving 2D ground coordinates via a pure TypeScript squarified treemap engine (Bruls et al.), rendered in a single <code>THREE.InstancedMesh</code> draw call.
+            <p class="card-desc">
+              3D git repository time-machine turning directory trees into squarified treemaps (Bruls et al.) inside a single <code>THREE.InstancedMesh</code> draw call, mapping LOC to height and commit age to emissive decay.
             </p>
-            <div class="project-meta">
+            <div class="card-foot">
               <ul class="tag-row">
-                <li class="tag">TypeScript 5.3</li>
+                <li class="tag">TypeScript</li>
                 <li class="tag">Three.js</li>
                 <li class="tag">WebGL</li>
-                <li class="tag">Vitest</li>
               </ul>
-              <span class="metric">Single draw call &middot; 60 FPS WebGL</span>
+              <span class="metric">1 draw call &middot; 60 FPS</span>
             </div>
-            <details class="arch-details">
-              <summary>Architecture notes</summary>
-              <div class="arch-notes">
-                <ul>
-                  <li>Maps lines of code to extruded building height, syntax categories to palette channels, and recency to emissive decay.</li>
-                  <li>Supports timeline scrubbing across repository commit history without rebuilding scene geometry buffers.</li>
-                </ul>
-              </div>
-            </details>
           </article>
 
-          <article class="project-row">
-            <div class="project-top">
-              <div class="project-id">
-                <h3 class="project-name">beat-lens</h3>
-                <span class="project-kind">Real-Time DSP</span>
+          <!-- 5. beat-lens -->
+          <article class="bento-card" data-cat="graphics">
+            <div class="card-visual-top" aria-hidden="true">
+              <svg viewBox="0 0 320 84" class="schematic">
+                <g fill="#38bdf8" opacity="0.75">
+                  <rect x="14" y="48" width="6" height="22" rx="1"/>
+                  <rect x="24" y="36" width="6" height="34" rx="1"/>
+                  <rect x="34" y="22" width="6" height="48" rx="1"/>
+                  <rect x="44" y="16" width="6" height="54" rx="1"/>
+                  <rect x="54" y="28" width="6" height="42" rx="1"/>
+                  <rect x="64" y="34" width="6" height="36" rx="1"/>
+                  <rect x="74" y="20" width="6" height="50" rx="1"/>
+                  <rect x="84" y="12" width="6" height="58" rx="1"/>
+                  <rect x="94" y="26" width="6" height="44" rx="1"/>
+                  <rect x="104" y="40" width="6" height="30" rx="1"/>
+                  <rect x="114" y="32" width="6" height="38" rx="1"/>
+                  <rect x="124" y="44" width="6" height="26" rx="1"/>
+                  <rect x="134" y="52" width="6" height="18" rx="1"/>
+                  <rect x="144" y="46" width="6" height="24" rx="1"/>
+                  <rect x="154" y="56" width="6" height="14" rx="1"/>
+                </g>
+                <text x="178" y="36" class="sch-txt">48-Band Log rFFT</text>
+                <text x="178" y="53" class="sch-sub">20 Hz &ndash; 16 kHz &middot; 13 MFCCs</text>
+              </svg>
+            </div>
+            <div class="card-top">
+              <div class="card-titles">
+                <span class="card-kicker">Real-Time DSP</span>
+                <h3>beat-lens</h3>
               </div>
-              <div class="project-actions">
-                <a class="action-live" href="https://omchandra0907-jpg.github.io/beat-lens/" target="_blank" rel="noopener noreferrer">Web Audio Visualizer &#8599;</a>
+              <div class="card-links">
+                <a class="action-live" href="https://omchandra0907-jpg.github.io/beat-lens/" target="_blank" rel="noopener noreferrer">Audio Lab &#8599;</a>
                 <a class="action-src" href="https://github.com/omchandra0907-jpg/beat-lens" target="_blank" rel="noopener noreferrer">Source &#8599;</a>
               </div>
             </div>
-            <p class="project-desc">
-              Lock-free circular audio ring buffer computing 2048-point Hann-windowed real FFT magnitudes mapped across 48 logarithmic cochlear bands (20 Hz &ndash; 16 kHz) with gravity-decay peak holds and background acoustic feature extraction.
+            <p class="card-desc">
+              Lock-free circular audio buffer running a 2048-point Hann-windowed rFFT into 48 logarithmic bands (20 Hz&ndash;16 kHz). Splits 60 Hz terminal bars from a 2 Hz worker computing 13 MFCCs, spectral centroid, and flux.
             </p>
-            <div class="project-meta">
+            <div class="card-foot">
               <ul class="tag-row">
-                <li class="tag">Python 3.10+</li>
+                <li class="tag">Python</li>
                 <li class="tag">NumPy / SciPy</li>
-                <li class="tag">sounddevice</li>
-                <li class="tag">Web Audio API</li>
+                <li class="tag">Web Audio</li>
               </ul>
-              <span class="metric">Sub-ms rFFT &middot; 60 Hz UI / 2 Hz MFCC</span>
+              <span class="metric">Sub-ms rFFT</span>
             </div>
-            <details class="arch-details">
-              <summary>Architecture notes</summary>
-              <div class="arch-notes">
-                <ul>
-                  <li>Decoupled two-speed pipeline: 60 Hz ANSI TrueColor bar rendering plus a 2 Hz worker computing 13 MFCCs, spectral centroid, and spectral flux.</li>
-                </ul>
-              </div>
-            </details>
           </article>
 
-        </div>
-
-        <p class="subsection-label">Hardware, Digital Logic &amp; Hackathons</p>
-        <div class="project-list">
-
-          <article class="project-row">
-            <div class="project-top">
-              <div class="project-id">
-                <h3 class="project-name">Analyzer(VCD)</h3>
-                <span class="project-kind">Digital Logic Waveform Engine</span>
+          <!-- 6. Analyzer(VCD) -->
+          <article class="bento-card" data-cat="hardware">
+            <div class="card-top">
+              <div class="card-titles">
+                <span class="card-kicker">Digital Logic</span>
+                <h3>Analyzer(VCD)</h3>
               </div>
-              <div class="project-actions">
-                <a class="action-live" href="https://omchandra0907-jpg.github.io/Analyzer-VCD-/" target="_blank" rel="noopener noreferrer">Waveform Viewer &#8599;</a>
+              <div class="card-links">
+                <a class="action-live" href="https://omchandra0907-jpg.github.io/Analyzer-VCD-/" target="_blank" rel="noopener noreferrer">Waveform UI &#8599;</a>
                 <a class="action-src" href="https://github.com/omchandra0907-jpg/Analyzer-VCD-" target="_blank" rel="noopener noreferrer">Source &#8599;</a>
               </div>
             </div>
-            <p class="project-desc">
-              Zero-dependency browser waveform analyzer parsing IEEE 1364 <code>.vcd</code> dumps and compiling Nand2Tetris <code>.out</code> hardware simulation tables on the fly with dual-cursor &Delta;t measurement and velocity-dampened canvas zoom/pan.
+            <p class="card-desc">
+              Zero-dependency browser waveform viewer parsing IEEE 1364 <code>.vcd</code> dumps and Nand2Tetris <code>.out</code> simulation tables on the fly with dual-cursor &Delta;t timing measurement.
             </p>
-            <div class="project-meta">
+            <div class="card-foot">
               <ul class="tag-row">
                 <li class="tag">ES Modules</li>
-                <li class="tag">HTML5 Canvas</li>
-                <li class="tag">IEEE 1364 VCD</li>
-                <li class="tag">Nand2Tetris</li>
+                <li class="tag">Canvas 2D</li>
+                <li class="tag">IEEE VCD</li>
               </ul>
-              <span class="metric">Zero dependencies</span>
+              <span class="metric">Zero deps</span>
             </div>
           </article>
 
-          <article class="project-row">
-            <div class="project-top">
-              <div class="project-id">
-                <h3 class="project-name">tracker</h3>
-                <span class="project-kind">SIH 2026 Qualifier (PS SIH26151)</span>
+          <!-- 7. tracker -->
+          <article class="bento-card" data-cat="security">
+            <div class="card-top">
+              <div class="card-titles">
+                <span class="card-kicker">SIH 2026 Qualifier</span>
+                <h3>tracker</h3>
               </div>
-              <div class="project-actions">
+              <div class="card-links">
                 <a class="action-src" href="https://github.com/omchandra0907-jpg/tracker" target="_blank" rel="noopener noreferrer">Source &#8599;</a>
               </div>
             </div>
-            <p class="project-desc">
-              Dark web threat-actor entity resolution and correlation platform built for Smart India Hackathon 2026, qualifying through the IIT Madras internal round. Links cross-forum aliases, PGP fingerprints, and wallet pivots in Neo4j with TF-IDF stylistic correlation.
+            <p class="card-desc">
+              Darknet threat-actor correlation platform for Smart India Hackathon 2026 (PS SIH26151), qualifying through IIT Madras internals. Models aliases, PGP fingerprints, and wallets in Neo4j with TF-IDF stylometry.
             </p>
-            <div class="project-meta">
+            <div class="card-foot">
               <ul class="tag-row">
-                <li class="tag">Neo4j / Cypher</li>
+                <li class="tag">Neo4j</li>
                 <li class="tag">Python</li>
-                <li class="tag">TF-IDF NLP</li>
-                <li class="tag">OSINT Graph</li>
+                <li class="tag">TF-IDF</li>
               </ul>
-              <span class="metric">IIT Madras internal qualifier</span>
+              <span class="metric">IITM Qualifier</span>
             </div>
           </article>
 
-          <article class="project-row">
-            <div class="project-top">
-              <div class="project-id">
-                <h3 class="project-name">Drone IDS</h3>
-                <span class="project-kind">PUSHPAK Grand Challenge &middot; Techfest IIT Bombay</span>
+          <!-- 8. Drone IDS -->
+          <article class="bento-card" data-cat="hardware">
+            <div class="card-top">
+              <div class="card-titles">
+                <span class="card-kicker">PUSHPAK &middot; Techfest IITB</span>
+                <h3>Drone IDS</h3>
               </div>
             </div>
-            <p class="project-desc">
-              Real-time UAV telemetry anomaly detection and alert dashboard engineered in a 5-member team for Objective 2 of the PUSHPAK Grand Challenge. Parses live MAVLink streams over UDP sockets to flag GPS spoofing jumps, kinematic violations, and geofence breaches.
+            <p class="card-desc">
+              Live UAV anomaly-detection dashboard built in a 5-member team for Objective 2 of the PUSHPAK Grand Challenge. Parses MAVLink UDP telemetry to catch GPS spoofing jumps, kinematic anomalies, and geofence breaches.
             </p>
-            <div class="project-meta">
+            <div class="card-foot">
               <ul class="tag-row">
                 <li class="tag">MAVLink</li>
                 <li class="tag">Python</li>
                 <li class="tag">UDP Sockets</li>
-                <li class="tag">Anomaly Detection</li>
               </ul>
-              <span class="metric">5-member defense team</span>
+              <span class="metric">5-member team</span>
             </div>
           </article>
 
@@ -327,44 +461,46 @@
     <section id="benchmarks" class="section" aria-labelledby="benchmarks-heading">
       <div class="container">
         <div class="section-header">
-          <h2 id="benchmarks-heading" class="section-title">Verification &amp; Benchmarks</h2>
-          <p class="section-note">Measured invariants</p>
+          <div>
+            <h2 id="benchmarks-heading" class="section-title">Benchmarks &amp; Verification</h2>
+            <p class="section-sub">Measured invariants across flagship builds.</p>
+          </div>
         </div>
 
         <div tabindex="0" role="region" aria-labelledby="benchmarks-heading" class="table-wrapper">
           <table class="bench-table">
-            <caption class="sr-only">Verified architectural milestones and test invariants</caption>
+            <caption class="sr-only">Verified architectural mechanisms and benchmark results</caption>
             <thead>
               <tr>
                 <th scope="col">System</th>
-                <th scope="col">Architectural Mechanism</th>
+                <th scope="col">Mechanism</th>
                 <th scope="col">Verification</th>
               </tr>
             </thead>
             <tbody>
               <tr>
                 <th scope="row">alchem-c</th>
-                <td>4-byte bit-packed cells in a flat 1D buffer with single-syscall ANSI TrueColor compositor</td>
+                <td>4-byte bit-packed cells in flat 1D buffer + single <code>write()</code> compositor</td>
                 <td>ASan &amp; UBSan clean &middot; 0 tick allocs &middot; 60 FPS</td>
               </tr>
               <tr>
                 <th scope="row">mirage-pot</th>
-                <td>Copy-on-write in-memory POSIX VFS per SSH session with dynamic canary credential baiting</td>
-                <td>10/10 pytest suite &middot; 0 host disk touches</td>
+                <td>Per-connection copy-on-write POSIX VFS in memory + canary baiting</td>
+                <td>10/10 pytest suite &middot; 0 host disk writes</td>
               </tr>
               <tr>
                 <th scope="row">ghost-drop</th>
-                <td>Dual-payload Argon2id + AES-256-GCM embedding with uniform entropy equalization</td>
+                <td>Dual-payload Argon2id + AES-256-GCM + noise floor equalization</td>
                 <td>Pixel drift &le; 1 &middot; PSNR &gt; 51.0 dB</td>
               </tr>
               <tr>
                 <th scope="row">chrono-git</th>
-                <td>Pure TypeScript squarified treemap layout rendered in one GPU InstancedMesh</td>
+                <td>Squarified treemap coordinates rendered in one GPU InstancedMesh</td>
                 <td>60 FPS WebGL &middot; 1 draw call</td>
               </tr>
               <tr>
                 <th scope="row">beat-lens</th>
-                <td>Lock-free circular ring buffer with 48-band logarithmic Hann rFFT &amp; MFCC worker</td>
+                <td>Lock-free audio ring buffer + 48-band Hann rFFT &amp; MFCC worker</td>
                 <td>Sub-ms FFT latency &middot; 60 Hz / 2 Hz split</td>
               </tr>
             </tbody>
@@ -374,86 +510,75 @@
     </section>
 
     <section id="logs" class="section" aria-labelledby="logs-heading">
-      <div class="container">
-        <div class="section-header">
-          <h2 id="logs-heading" class="section-title">Engineering &amp; Security Logs</h2>
-          <p class="section-note">2026 milestones</p>
+      <div class="container two-col-band">
+        <div>
+          <div class="section-header">
+            <h2 id="logs-heading" class="section-title">2026 Timeline &amp; Security Logs</h2>
+          </div>
+          <ol class="ledger">
+            <li class="ledger-item">
+              <span class="date-col">Nov 2026</span>
+              <div>
+                <span class="ledger-title">Shipped mirage-pot, ghost-drop, chrono-git &amp; beat-lens</span>
+                <span class="ledger-desc">Published all four repositories with live interactive browser demos on GitHub Pages.</span>
+              </div>
+            </li>
+            <li class="ledger-item">
+              <span class="date-col">Nov 2026</span>
+              <div>
+                <span class="ledger-title">RAKSHAM AI Cybersecurity Hackathon</span>
+                <span class="ledger-desc">Competed across offensive and defensive AI-assisted vulnerability triage tracks.</span>
+              </div>
+            </li>
+            <li class="ledger-item">
+              <span class="date-col">Oct 2026</span>
+              <div>
+                <span class="ledger-title">Smart India Hackathon 2026 Qualifier (IIT Madras)</span>
+                <span class="ledger-desc">Qualified internal round for PS SIH26151 with the Neo4j + TF-IDF darknet link-analysis tool <code>tracker</code>.</span>
+              </div>
+            </li>
+            <li class="ledger-item">
+              <span class="date-col">Oct 2026</span>
+              <div>
+                <span class="ledger-title">Built alchem-c cellular engine</span>
+                <span class="ledger-desc">Pure C99 terminal physics engine verified under AddressSanitizer and UndefinedBehaviorSanitizer.</span>
+              </div>
+            </li>
+            <li class="ledger-item">
+              <span class="date-col">2026</span>
+              <div>
+                <span class="ledger-title">PUSHPAK IITB, 10-Challenge CTF Writeups &amp; NSS Sign Glove</span>
+                <span class="ledger-desc">Built MAVLink Drone IDS, C crypto suite (AES-CBC, Grain-128AEADv2, SHA-256), Nand2Tetris assembler/VM, and ESP32/BLE flex-sensor glove.</span>
+              </div>
+            </li>
+          </ol>
         </div>
 
-        <ol class="ledger">
-          <li class="ledger-item">
-            <span class="date-col">Nov 2026</span>
-            <div>
-              <span class="ledger-title">Deployed mirage-pot, ghost-drop, chrono-git &amp; beat-lens</span>
-              <span class="ledger-desc">Shipped four open-source systems spanning SSH deception telemetry, coercion-resistant steganography, GPU treemap visualization, and real-time spectral DSP with interactive browser labs.</span>
-            </div>
-          </li>
-          <li class="ledger-item">
-            <span class="date-col">Nov 2026</span>
-            <div>
-              <span class="ledger-title">RAKSHAM AI Cybersecurity Hackathon</span>
-              <span class="ledger-desc">Competed across national AI-assisted offensive and defensive security tracks covering automated vulnerability triage and mitigation workflows.</span>
-            </div>
-          </li>
-          <li class="ledger-item">
-            <span class="date-col">Oct 2026</span>
-            <div>
-              <span class="ledger-title">Smart India Hackathon 2026 Qualifier &middot; IIT Madras</span>
-              <span class="ledger-desc">Qualified through the IIT Madras internal round for PS SIH26151 with the Neo4j + TF-IDF darknet entity-correlation platform <code>tracker</code>.</span>
-            </div>
-          </li>
-          <li class="ledger-item">
-            <span class="date-col">Oct 2026</span>
-            <div>
-              <span class="ledger-title">Shipped alchem-c cellular automata engine</span>
-              <span class="ledger-desc">Built a pure C99 falling-sand and chemical reaction simulation verified cleanly under AddressSanitizer and UndefinedBehaviorSanitizer.</span>
-            </div>
-          </li>
-          <li class="ledger-item">
-            <span class="date-col">2026</span>
-            <div>
-              <span class="ledger-title">PUSHPAK Grand Challenge (Techfest IIT Bombay) &amp; 10-Challenge CTF Writeups</span>
-              <span class="ledger-desc">Engineered a live MAVLink Drone IDS for Objective 2 and documented exploit chains across Python sandbox escapes, Ghidra RE, SageMath ECC/RSA, and stack overflows.</span>
-            </div>
-          </li>
-          <li class="ledger-item">
-            <span class="date-col">2026</span>
-            <div>
-              <span class="ledger-title">C Cryptography Suite, Nand2Tetris Toolchain &amp; NSS Smart Sign Glove</span>
-              <span class="ledger-desc">Implemented AES-CBC, Grain-128AEADv2, and SHA-256 from scratch in C alongside a Python Hack Assembler/VM Translator, plus an ESP32/BLE flex-sensor glove under NSS IIT Madras.</span>
-            </div>
-          </li>
-        </ol>
-      </div>
-    </section>
-
-    <section id="stack" class="section" aria-labelledby="stack-heading">
-      <div class="container">
-        <div class="section-header">
-          <h2 id="stack-heading" class="section-title">Technical Stack</h2>
-          <p class="section-note">Core toolchains</p>
-        </div>
-
-        <div class="spec-grid">
-          <div class="spec-row">
-            <div class="spec-key">Systems &amp; Low-Level</div>
-            <div class="spec-val">C99/C11, POSIX APIs, termios, Cache-Aligned Buffers, ASan, UBSan, Valgrind, GNU Make</div>
+        <div id="stack">
+          <div class="section-header">
+            <h2 class="section-title">Stack &amp; Environment</h2>
           </div>
-          <div class="spec-row">
-            <div class="spec-key">Security &amp; RE</div>
-            <div class="spec-val">SSH Deception &amp; In-Memory VFS, MITRE ATT&amp;CK, Ghidra, Binary Exploitation, OSINT / Neo4j, Wireshark</div>
-          </div>
-          <div class="spec-row">
-            <div class="spec-key">Applied Cryptography</div>
-            <div class="spec-val">Argon2id, AES-256-GCM, AES-CBC, ChaCha20-Poly1305, Grain-128AEADv2, SHA-256, LSB Steganography</div>
-          </div>
-          <div class="spec-row">
-            <div class="spec-key">Graphics &amp; DSP</div>
-            <div class="spec-val">TypeScript, Three.js, WebGL InstancedMesh, Canvas API, rFFT, MFCCs, NumPy, SciPy</div>
-          </div>
-          <div class="spec-row">
-            <div class="spec-key">Hardware &amp; Linux</div>
-            <div class="spec-val">Arch Linux (Zen Kernel / Hyprland), RHEL 9, Kali, Neovim, Git, IEEE VCD / HDL, ESP32, Fusion 360</div>
+          <div class="spec-grid">
+            <div class="spec-row">
+              <div class="spec-key">Systems</div>
+              <div class="spec-val">C99/C11, POSIX, termios, ASan/UBSan, Valgrind, GNU Make</div>
+            </div>
+            <div class="spec-row">
+              <div class="spec-key">Security</div>
+              <div class="spec-val">SSH Deception, MITRE ATT&amp;CK, Ghidra, Binary RE, Neo4j, Wireshark</div>
+            </div>
+            <div class="spec-row">
+              <div class="spec-key">Crypto</div>
+              <div class="spec-val">Argon2id, AES-256-GCM, AES-CBC, Grain-128, SHA-256, LSB Stego</div>
+            </div>
+            <div class="spec-row">
+              <div class="spec-key">Graphics &amp; DSP</div>
+              <div class="spec-val">TypeScript, Three.js, WebGL, Canvas 2D, rFFT, MFCC, NumPy, SciPy</div>
+            </div>
+            <div class="spec-row">
+              <div class="spec-key">Daily Setup</div>
+              <div class="spec-val">Arch Linux (Zen / Hyprland), RHEL 9, Kali, Neovim, ESP32, Fusion 360</div>
+            </div>
           </div>
         </div>
       </div>
@@ -462,7 +587,7 @@
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <span>Om Chandra &middot; Built without frameworks or client JS</span>
+      <span>Om Chandra &middot; omchandra.me</span>
       <div class="footer-links">
         <a href="https://github.com/omchandra0907-jpg" target="_blank" rel="noopener noreferrer">GitHub</a>
         <a href="https://www.linkedin.com/in/om-chandra-198812425/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
