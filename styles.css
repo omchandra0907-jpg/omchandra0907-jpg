@@ -52,6 +52,7 @@
 }
 
 html {
+  container-type: scroll-state;
   scroll-behavior: smooth;
   font-size: 16px;
 }
